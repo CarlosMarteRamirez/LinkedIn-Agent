@@ -1,0 +1,24 @@
+{
+  "name": "Carlos Chender Marte Ramirez",
+  "email": "carlosmarteramirez@outlook.com",
+  "phone": "18294850993",
+  "country": "Dominican Republic",
+  "english_level": "Professional B2",
+  "years_python": 1,
+  "years_java": 0,
+  "remote_only": false,
+  "preferred_countries": ["Spain", "Mexico", "Canada", "United States", "Dominican Republic"],
+  "salary_min_usd": 20000,
+  "cv_path": "data/cv.pdf",
+  "answers": {
+    "english_level": "Professional B2",
+    "authorized_to_work_eu": "No",
+    "visa_sponsorship_required": "Yes",
+    "willing_to_relocate": "Yes",
+    "years_experience_python": "1",
+    "years_experience_java": "0",
+    "salary_expectation": "20000 USD",
+    "remote_work": "Yes",
+    "gender": "Male"
+  }
+}

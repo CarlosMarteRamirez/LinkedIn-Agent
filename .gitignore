@@ -1,0 +1,11 @@
+.env
+browser_data/
+database/jobs.db
+logs/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.egg-info/
+dist/
+build/
